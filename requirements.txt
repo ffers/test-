@@ -1,0 +1,29 @@
+# Web scraping
+requests==2.31.0
+beautifulsoup4==4.12.3
+lxml==5.1.0
+aiohttp==3.9.1
+
+# Database
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.25
+alembic==1.13.1
+
+# Telegram
+python-telegram-bot==20.7
+
+# Email
+sendgrid==6.11.0
+
+# Scheduling
+APScheduler==3.10.4
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Utilities
+validators==0.22.0
+python-dateutil==2.8.2
+
+# Payment (for future monetization)
+stripe==7.10.0

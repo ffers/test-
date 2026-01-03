@@ -1,0 +1,30 @@
+[Unit]
+Description=Rental Alert Bot NL - Telegram Bot for Dutch Rental Listings
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+Type=simple
+User=your-username
+Group=your-username
+WorkingDirectory=/path/to/rental-alert-bot
+Environment="PATH=/usr/bin:/usr/local/bin"
+EnvironmentFile=/path/to/rental-alert-bot/.env
+ExecStart=/usr/bin/python3 /path/to/rental-alert-bot/main.py
+Restart=always
+RestartSec=10
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/path/to/rental-alert-bot
+
+# Logging
+StandardOutput=append:/var/log/rental-alert-bot/output.log
+StandardError=append:/var/log/rental-alert-bot/error.log
+SyslogIdentifier=rental-alert-bot
+
+[Install]
+WantedBy=multi-user.target

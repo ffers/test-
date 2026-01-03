@@ -127,3 +127,10 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Project specific
+rental_alert_bot.log
+*.log
+.DS_Store
+.idea/
+.vscode/
